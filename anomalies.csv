@@ -1,0 +1,11 @@
+Date,Call_Volume,Expected_Volume,Percent_Difference,Anomaly_Type,Possible_Cause
+2024-09-04,236,153,54.7,Spike,Severe weather event
+2024-09-05,234,153,53.4,Spike,Severe weather event
+2024-09-30,255,153,67.2,Spike,Severe weather event
+2024-10-01,259,153,69.8,Spike,Severe weather event
+2024-10-08,268,153,75.7,Spike,Severe weather event
+2025-05-01,127,161,-21.1,Dip,Severe weather event
+2025-06-22,68,114,-40.4,Dip,Severe weather event
+2025-08-10,139,105,32.4,Spike,Severe weather event
+2025-09-22,144,200,-28.0,Dip,Severe weather event
+2025-11-16,173,117,47.9,Spike,Severe weather event
